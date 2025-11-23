@@ -1,0 +1,16 @@
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.exe.config
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.exe
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.pdb
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.csproj.AssemblyReference.cache
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.csproj.CoreCompileInputs.cache
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.exe
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.pdb
+C:\Users\diego\source\repos\Alg4 ate Alg10\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.exe.config
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.csproj.AssemblyReference.cache
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.exe.config
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.csproj.CoreCompileInputs.cache
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.exe
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\obj\Debug\Alg4 ate Alg10.pdb
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.exe.config
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.exe
+C:\Users\diego\OneDrive\Documentos\lista 8\Lista-8-Poo\Alg4 ate Alg10\bin\Debug\Alg4 ate Alg10.pdb
